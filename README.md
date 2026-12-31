@@ -14,7 +14,7 @@ python3 -m http.server --bind 127.0.0.1 --directory public 8000
 ```
 
 No build step is required. Check the home page, the copy button and the
-guides at /inboxes/, /forwarding/ and /webhooks/ on mobile and desktop.
+guides at /docs/, /inboxes/, /forwarding/ and /webhooks/ on mobile and desktop.
 
 ## Deploy
 

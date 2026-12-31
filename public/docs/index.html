@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docs · MailVault</title>
+<link rel="canonical" href="https://mailvault.sh/docs/">
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/mail.css">
+</head>
+<body id="top">
+<header><a class="brand" href="/"><img width="36" height="36" src="/mark.svg" alt="">MailVault</a>
+<nav aria-label="Main"><a href="/inboxes/">Inboxes</a><a href="/forwarding/">Forwarding</a><a href="/webhooks/">Webhooks</a><a aria-current="page" href="/docs/">Docs</a><a class="git" href="https://github.com/mailvault/mailvault">GitHub ↗</a></nav></header>
+<main class="guide">
+<a href="/" class="label">← MailVault / Docs</a>
+<h1>Receive your first email.</h1>
+<p class="lead">Try a local inbox in minutes or connect a domain you own to a public mail server.</p>
+<h2>Deploy on a VPS</h2>
+<p>Before renting a server, check that it can receive traffic on TCP 25. Changing the local port won’t change where other mail servers deliver. If only outbound 25 is blocked, you can forward through a relay on 587.</p>
+<p>Compare seven providers, set up Ubuntu and PostgreSQL, then test TLS and recipient checks before changing your MX. The guide covers SPF, DKIM, DMARC and MTA-STS.</p>
+<a href="https://github.com/mailvault/mailvault/blob/main/docs/vps.md">Set up a VPS with your own domain →</a>
+<h2>Try it locally</h2>
+<p>Start with the <a href="https://github.com/mailvault/mailvault#quick-start">quick start</a>. Then <a href="/inboxes/">read an encrypted inbox</a>, <a href="/forwarding/">forward mail</a> or <a href="/webhooks/">receive a webhook</a>.</p>
+<h2>Operate your server</h2>
+<p>Review <a href="https://github.com/mailvault/mailvault/blob/main/docs/running.md">configuration and backups</a>, <a href="https://github.com/mailvault/mailvault/blob/main/docs/verification.md">sender verification</a> and <a href="https://github.com/mailvault/mailvault/blob/main/docs/smtp.md">SMTP replies</a>.</p>
+<a href="https://github.com/mailvault/mailvault/tree/main/docs">All documentation on GitHub ↗</a>
+</main>
+<footer id="roadmap"><strong>MailVault · MIT</strong><a href="https://pkg.go.dev/github.com/mailvault/mailvault/pkg/mailvault">Go SDK</a><a href="https://github.com/mailvault/mailvault/blob/main/docs/roadmap.md">Roadmap</a><a href="https://github.com/mailvault/mailvault/blob/main/CONTRIBUTING.md">Contribute</a><a href="https://github.com/mailvault/mailvault/security">Security</a></footer>
+</body>
+</html>
